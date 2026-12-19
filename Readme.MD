@@ -20,12 +20,14 @@ I build AI-powered software, CRM, ERP and apps, plus SEO-ready websites that win
 
 ## Expertise
 
-- **Frontend & Mobile:** TypeScript, JavaScript, React, Next.js, React Native (Expo), Flutter, Redux Toolkit, Tailwind CSS
-- **Backend:** Node.js, Express, REST APIs, GraphQL, Socket.IO, Microservices
-- **Databases & Caching:** PostgreSQL, MongoDB, Prisma, Redis
-- **Messaging & Real-time:** Kafka, Socket.IO, Redis Pub/Sub
-- **AI & Integrations:** AI agents, LLM API integration, third-party AI services, payment, messaging and analytics APIs
-- **Cloud & DevOps:** Docker, Kubernetes, Nginx, Caddy, Google Cloud, AWS (EC2, S3), Cloudflare, CI/CD
+| Area | Skills |
+|:---|:---|
+| **Frontend & Mobile** | TypeScript · JavaScript · React · Next.js · React Native (Expo) · Flutter · Redux Toolkit · Tailwind CSS |
+| **Backend** | Node.js · Express · REST APIs · GraphQL · Socket.IO · Microservices |
+| **Databases & Caching** | PostgreSQL · MongoDB · Prisma · Redis |
+| **Messaging & Real-time** | Kafka · Socket.IO · Redis Pub/Sub |
+| **AI & Integrations** | AI agents · LLM API integration · Third-party AI services · Payment, messaging and analytics APIs |
+| **Cloud & DevOps** | Docker · Kubernetes · Nginx · Caddy · Google Cloud · AWS (EC2, S3) · Cloudflare · CI/CD |
 
 ## Experience
 
