@@ -13,44 +13,19 @@ I build AI-powered software, CRM, ERP and apps, plus SEO-ready websites that win
 
 ## What I can build for you
 
-- 🧩 **SaaS platforms:** multi-tenant, subscription products with billing, dashboards and team roles.
-- 📇 **CRM and ERP systems:** leads, quotes, invoices, finance, inventory and staff operations in one place.
-- 🛠️ **Custom software:** internal tools and workflow automation shaped around how your business already works.
-- 📱 **Mobile apps:** cross-platform Android and iOS apps with **React Native** and **Flutter**, from one codebase.
-- 🤖 **AI agents and integrations:** LLM-powered assistants, document processing and automation inside your product.
-- 🔎 **SEO-ready websites:** fast, server-rendered business sites built to rank on Google and turn visitors into leads.
+- 🧩 **SaaS, CRM, ERP and business websites:** subscription platforms and business systems for leads, sales, finance and team operations.
+- 📱 **Custom web and mobile apps:** web apps with Next.js, plus cross-platform Android and iOS apps with React Native and Flutter.
+- 🤖 **AI integration:** AI agents, LLM-powered assistants and automation built into your product.
+- 🔎 **SEO:** fast, search-ready websites built to rank on Google and turn visitors into leads.
 
 ## Expertise
 
-<table>
-  <tr>
-    <td width="160"><b>Frontend & Mobile</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,redux,tailwind,flutter,dart&perline=10" height="40" alt="TypeScript, React, Next.js, Redux, Tailwind CSS, Flutter, Dart" /><br />
-      TypeScript · React · Next.js · React Native (Expo) · Flutter · Redux Toolkit · Tailwind CSS
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,redis,graphql&perline=10" height="40" alt="Node.js, Express, Prisma, PostgreSQL, MongoDB, Redis, GraphQL" /><br />
-      Node.js · Express · Prisma · PostgreSQL · MongoDB · Redis · Socket.IO · GraphQL · REST APIs
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI & Integrations</b></td>
-    <td>
-      AI agents · LLM API integration · third-party AI services · payment, messaging and analytics APIs · AI-assisted development (Claude, Cursor)
-    </td>
-  </tr>
-  <tr>
-    <td><b>Cloud & DevOps</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,gcp,aws,cloudflare,githubactions&perline=10" height="40" alt="Docker, Kubernetes, Nginx, Google Cloud, AWS, Cloudflare, GitHub Actions" /><br />
-      Docker · Kubernetes · Nginx · Caddy · Google Cloud · AWS (EC2, S3) · Cloudflare · CI/CD
-    </td>
-  </tr>
-</table>
+- **Frontend & Mobile:** TypeScript, JavaScript, React, Next.js, React Native (Expo), Flutter, Redux Toolkit, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs, GraphQL, Socket.IO, Microservices
+- **Databases & Caching:** PostgreSQL, MongoDB, Prisma, Redis
+- **Messaging & Real-time:** Kafka, Socket.IO, Redis Pub/Sub
+- **AI & Integrations:** AI agents, LLM API integration, third-party AI services, payment, messaging and analytics APIs
+- **Cloud & DevOps:** Docker, Kubernetes, Nginx, Caddy, Google Cloud, AWS (EC2, S3), Cloudflare, CI/CD
 
 ## Experience
 
